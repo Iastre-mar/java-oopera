@@ -1,6 +1,12 @@
 package project.theatre;
 
-import project.model.*;
+import project.model.Actor;
+import project.model.Ballet;
+import project.model.Director;
+import project.model.Gender;
+import project.model.Opera;
+import project.model.Person;
+import project.model.Show;
 
 public class Theatre {
     public static final String FIRST_LIBRETTO = "First libretto";
